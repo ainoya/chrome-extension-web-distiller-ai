@@ -8,7 +8,7 @@
     "allowSyntheticDefaultImports": true,
     "strict": true,
     "noEmit": true,
-    "baseUrl": ".",
+    "types": ["node"]
   },
   "include": ["vite.config.ts"]
 }
