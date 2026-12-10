@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
+    "lint": "eslint . --max-warnings 0",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -26,6 +26,8 @@
     "turndown": "^7.2.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/chrome": "^0.3.0",
     "@types/node": "^26.0.0",
     "@types/react": "^19.0.0",
@@ -34,13 +36,13 @@
     "@typescript-eslint/eslint-plugin": "^8.0.0",
     "@typescript-eslint/parser": "^8.0.0",
     "@vitejs/plugin-react-swc": "^4.0.0",
-    "autoprefixer": "^10.4.19",
     "eslint": "^10.0.0",
     "eslint-plugin-react-hooks": "^7.0.0",
     "eslint-plugin-react-refresh": "^0.5.0",
+    "globals": "^17.15.0",
     "postcss": "^8.5.23",
     "tailwindcss": "^4.0.0",
-    "typescript": "^7.0.0",
+    "typescript": "^6.0.3",
     "vite": "^8.0.0"
   }
 }
