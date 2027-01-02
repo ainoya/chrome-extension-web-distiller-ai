@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.11](https://github.com/ainoya/chrome-extension-web-distiller-ai/compare/v0.0.10...v0.0.11) - 2027-01-02
+
+- chore(deps): fix security vulnerabilities (2027-01-02) by @ainoya in https://github.com/ainoya/chrome-extension-web-distiller-ai/pull/89
+
 ## [v0.0.10](https://github.com/ainoya/chrome-extension-web-distiller-ai/compare/v0.0.9...v0.0.10) - 2026-12-10
 
 - chore(deps): bump micromatch from 4.0.7 to 4.0.8 in the npm_and_yarn group across 1 directory by @dependabot[bot] in https://github.com/ainoya/chrome-extension-web-distiller-ai/pull/42
